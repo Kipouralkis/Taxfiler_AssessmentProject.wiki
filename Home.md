@@ -8,7 +8,7 @@ EasyTax! is a simple web application to help you get tax filing advice. By compl
 
 ### Project Structure:
 
-    ```bash
+    
     /project
     ├── static
     │   ├── script.js
@@ -31,7 +31,7 @@ EasyTax! is a simple web application to help you get tax filing advice. By compl
     ├── app.py
     ├── requirements.txt
     └── Dockerfile
-    ```
+    
 
 ### Description of directory and contents
 
